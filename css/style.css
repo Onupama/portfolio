@@ -4,8 +4,6 @@
     box-sizing: border-box;
 }
 
-/* Custom Properties, update these for your own design */
-
 :root {
     --ff-primary: 'Lora', serif;
     --ff-secondary: 'Roboto Slab', serif;
@@ -36,11 +34,9 @@
 }
 
 /* General styles */
-
-/* endable this to add smooth scrolling */
-/* html {
+html {
     scroll-behavior: smooth;
-} */
+}
 
 body {
     background: var(--color-light);
@@ -71,7 +67,6 @@ strong {
 
 
 /* Buttons */
-
 .btn {
     display: inline-block;
     padding: 1em 2.5em;
@@ -92,7 +87,6 @@ strong {
 
 
 /* Typography */
-
 h1,
 h2,
 h3 {
@@ -140,17 +134,11 @@ h3 { font-size: var(--fs-h3) }
 
 
 /* Header */
-
 header {
     display: flex;
     justify-content: space-between;
     padding: 1em;
 }
-
-/* .logo {
-    max-width: 130px;
-    height: 18px;
-} */
 
 .nav {
     position: fixed;
@@ -247,7 +235,6 @@ header {
 
 
 /*  Intro section  */
-
 .intro {
     position: relative;
 }
@@ -294,12 +281,10 @@ header {
 
 
 /*  My services section  */
-
 .my-services {
     background-color: var(--color-dark);
     background: linear-gradient(0deg, rgba(0, 0, 0, 0.80), rgba(0, 0, 0, 0.80)), url(../img/services-bg3.jpg);
     background-size: cover;
-    /* background-blend-mode:normal; */
     color: var(--color-light);
     text-align: center;
 }
@@ -347,7 +332,6 @@ header {
 
 
 /*  About me section  */
-
 .about-me {
     max-width: 1000px;
     margin: 0 auto;
@@ -360,7 +344,6 @@ header {
 
 @media (min-width: 600px) {
     .about-me {
-        /* display: grid; */
         grid-template-columns: 1fr 200px;
         grid-template-areas: 
             "title img"
@@ -392,7 +375,6 @@ header {
 
 
 /* My Work section*/
-
 .my-work {
     background-color: var(--color-dark);
     color: var(--color-light);
@@ -433,7 +415,6 @@ header {
 
 
 /* footer */
-
 .footer {
     background: #111;
     color: var(--color-accent);
@@ -478,7 +459,6 @@ header {
 
 
 /* Individual portfolio item styles */
-
 .portfolio-intro {
     padding: 5em 2em 2em 2em;
 }
